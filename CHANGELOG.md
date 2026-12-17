@@ -5,18 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.1.4] - 2026-10-20
-
-### Changed
-
-- Every `@deepseek-ai/*` peer dependency is now optional
-  (`peerDependenciesMeta`), the way `moqi-tui` declares them. The Harness
-  provides these packages in-box, and DeepSeek Harness 0.2.1 profiles set
-  `autoInstallPeers: false`, so `dsh plugin add` no longer prints
-  `Issues with peer dependencies found`. The version ranges are unchanged.
+## [0.1.4] - 2026-12-17
 
 ### Added
 
+- Support for DeepSeek Harness **0.3.x** (`^0.3.0-rc.0` added to
+  `@deepseek-ai/dsh-*` `peerDependencies`, and `0.3.0-rc.4` added to the CI
+  typecheck matrix).
 - CI guard that fails if any `@deepseek-ai/*` package appears under
   `dependencies`, which would put a stale core copy into the profile and
   shadow the in-box one.
@@ -24,6 +19,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   runs `dsh plugin --profile t add` with the packed package in a fresh
   `DSH_HOME`, and checks that `dsh --profile t --dump-config` succeeds and that
   no `@deepseek-ai/*` copy lands in the profile.
+
+### Changed
+
+- Every `@deepseek-ai/*` peer dependency is now optional
+  (`peerDependenciesMeta`), the way `moqi-tui` declares them. The Harness
+  provides these packages in-box, and DeepSeek Harness 0.2.1+ profiles set
+  `autoInstallPeers: false`, so `dsh plugin add` no longer prints
+  `Issues with peer dependencies found`.
 
 ## [0.1.3] - 2026-10-18
 

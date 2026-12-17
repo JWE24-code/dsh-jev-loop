@@ -30,10 +30,10 @@ listing step per release.
 
 ## Compatibility
 
-Supported Harness lines: **0.1.5-rc.x** and **0.2.0 / 0.2.1** (CI typechecks
-against `@deepseek-ai/dsh@0.1.5-rc.3`, `0.2.0-rc.2`, and `0.2.1-rc.2`). The
-`peerDependencies` ranges say exactly that; a newer line is untested until it
-is added to the CI matrix.
+Supported Harness lines: **0.1.5-rc.x**, **0.2.x**, and **0.3.x** (CI
+typechecks against `@deepseek-ai/dsh@0.1.5-rc.3`, `0.2.0-rc.2`, `0.2.1-rc.2`,
+and `0.3.0-rc.4`). The `peerDependencies` ranges say exactly that; a newer line
+is untested until it is added to the CI matrix.
 
 ## Install
 
